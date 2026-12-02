@@ -6,12 +6,6 @@
 //   numbers and returns the four values the assignment asks for. Having it in
 //   its own file makes it easy to read, test and explain in the interview.
 //
-// RULES (from the assignment):
-//   hours <= 40 : pay = hours x rate            , overtimePay = 0
-//   hours  > 40 : pay = 40 x rate               ,
-//                 overtimePay = (hours - 40) x rate x 1.5
-//   totalPay = pay + overtimePay
-//   tax      = pay x taxRate      (NOTE: uses regular pay, not total pay)
 // ============================================================================
 
 const REGULAR_HOURS_LIMIT = 40; // hours paid at the normal rate
